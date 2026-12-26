@@ -71,3 +71,14 @@ VS Code에서 위 가상환경의 Python을 선택한다. 과제 00은 NumPy와 
 - [07-ml-strategy](src/assignments/07-ml-strategy/notes.md)
 - [08-cnn](src/assignments/08-cnn/notes.md)
 - [09-sequence-models](src/assignments/09-sequence-models/notes.md)
+
+## 개발 환경
+
+| 항목 | 버전 |
+|---|---|
+| OS | Windows 11 |
+| IDE | Visual Studio Code |
+| Python | 3.11.9 |
+| NumPy | 2.4.6 |
+| Matplotlib | 3.11.2 |
+| Scikit-learn | 1.9.1 |
