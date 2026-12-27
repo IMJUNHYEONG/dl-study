@@ -9,3 +9,7 @@ Thumbs.db
 # Obsidian
 .obsidian/
 .trash/
+
+# Personal study notes and attachments
+/study/*
+!/study/.gitkeep
