@@ -5,9 +5,9 @@
 ## 첫 주
 
 - [ ] C1 W1 수강 후 01번 요약 작성
-- [ ] 과제 00의 네 실험을 수행하고 그래프와 답변 기록
 - [ ] C1 W2 수강 후 02번 요약 작성
-- [ ] 과제 01의 함수 6개와 기울기 검증 구현 후 실험 A–C 기록
+- [ ] [과제 0 · NumPy 워밍업 실습 안내](src/assignments/00-numpy-warmup/README.md) — 네 문제를 풀고 [보고서](src/assignments/00-numpy-warmup/notes.md)에 결과와 질문 답변 작성
+- [ ] [과제 1 · 로지스틱 회귀 실습 안내](src/assignments/01-logistic-regression/README.md) — 기울기 검증과 실험 A–C 수행 후 [보고서](src/assignments/01-logistic-regression/notes.md) 작성
 - [ ] 1월 3일까지 GitHub에서 그림과 문서 확인 후 메일 보고
 
 ## Windows PowerShell 환경 준비
