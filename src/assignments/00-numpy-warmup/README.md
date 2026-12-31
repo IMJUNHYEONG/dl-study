@@ -1,6 +1,6 @@
 # 과제 0 — numpy 워밍업
 
-[DL 학습 개요로 돌아가기](학부연구생_DL_Specialization.md)
+[DL 학습 개요로 돌아가기](../../../README.md)
 
 - 제출: 코드와 `notes.md` 를 `src/assignments/00-numpy-warmup/` 에 커밋
 - 대응 강의: Course 1 Week 1 (Introduction to Deep Learning) — 이후 과제를 위한 준비 운동
